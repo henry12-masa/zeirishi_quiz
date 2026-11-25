@@ -33,11 +33,3 @@ window.quizData.zeirishiSyotokuAdvanced = [
 {q:"非居住者は原則どの所得に課税される？",c:["国内源泉所得","全世界所得","国外所得","すべて非課税"],a:"国内源泉所得"}
 
 ];
-
-{
-  window.quizData.zeirishiSyotokuAdvanced.push({
-    q:`所得税法応用問題${i}：課税所得金額を計算するとき、所得金額から差し引くものは？`,
-    c:["所得控除","税額控除","消費税","住民税"],
-    a:"所得控除"
-  });
-}
